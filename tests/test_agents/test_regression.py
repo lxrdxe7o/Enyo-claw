@@ -17,7 +17,10 @@ class _FakeStore:
 
 
 class _FakeRouter:
-    def __init__(self, response): self.response = response; self.task = None
+    def __init__(self, response):
+        self.response = response
+        self.task = None
+
     async def route(self, prompt, *, task):
         self.task = task
         return self.response

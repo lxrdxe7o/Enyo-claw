@@ -1,7 +1,6 @@
 import hashlib
 import hmac
 
-import pytest
 
 from app.hmac_validator import verify_signature
 
