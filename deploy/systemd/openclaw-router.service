@@ -1,0 +1,17 @@
+[Unit]
+Description=OpenClaw GitHub Org Monitor — LLM router (future-detached)
+After=network.target ollama.service
+ConditionPathExists=%h/Dev/Personal/Enyo/.venv/bin/python
+
+[Service]
+Type=simple
+WorkingDirectory=%h/Dev/Personal/Enyo
+EnvironmentFile=%h/.openclaw/.env
+ExecStart=%h/Dev/Personal/Enyo/.venv/bin/python -m app.llm.router_server
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=default.target

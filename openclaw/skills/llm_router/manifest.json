@@ -1,0 +1,18 @@
+{
+  "name": "llm_router",
+  "version": "0.1.0",
+  "description": "Task-aware LLM fallback chain (Gemini -> OpenRouter -> Ollama)",
+  "entrypoint": {
+    "type": "python",
+    "module": "app.llm.router",
+    "callable": "LLMRouter.default"
+  },
+  "tasks": ["security", "breaking", "regression", "triage"],
+  "config": {
+    "max_tokens": 4096,
+    "temperature": 0.1,
+    "retries": 3,
+    "retry_base_seconds": 5
+  },
+  "permissions": ["network:gemini", "network:openrouter", "network:ollama"]
+}

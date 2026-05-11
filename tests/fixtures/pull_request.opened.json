@@ -1,0 +1,20 @@
+{
+  "action": "opened",
+  "number": 42,
+  "pull_request": {
+    "number": 42,
+    "head": {"sha": "deadbeef0001"},
+    "base": {"sha": "cafebabe0001"},
+    "title": "Add feature",
+    "user": {"login": "alice"},
+    "draft": false,
+    "additions": 120,
+    "deletions": 8
+  },
+  "repository": {
+    "full_name": "openclaw/example",
+    "name": "example",
+    "owner": {"login": "openclaw"}
+  },
+  "sender": {"login": "alice"}
+}
